@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Check, X, Heart } from 'lucide-react';
 import ReferralForm from '../components/ReferralForm';
+import YouTubeEmbed from '../components/YouTubeEmbed';
 import { captureTrackingParams, getReferralCode } from '../utils/tracking';
 import { trackReferralClick } from '../utils/webhook';
 import { useLang } from '../i18n/useLang';
@@ -82,6 +83,16 @@ export default function ReferralLanding() {
           </h1>
 
           <p className="font-cardo italic text-white/75 text-base sm:text-lg">{t.referralLanding.heroTagline}</p>
+        </div>
+      </section>
+
+      {/* VIDEO */}
+      <section className="bg-[#F8F5EF] py-14 sm:py-20 px-4 sm:px-6 lg:px-10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-cardo font-bold text-brand-dark-green text-center leading-tight mb-8 sm:mb-10" style={{ fontSize: 'clamp(1.9rem, 4vw, 2.8rem)' }}>
+            {t.referralLanding.videoTitle}
+          </h2>
+          <YouTubeEmbed videoId="IbbDeBHnM9Y" title={t.referralLanding.videoTitle} playLabel={t.referralLanding.videoPlayLabel} />
         </div>
       </section>
 
